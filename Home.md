@@ -1,4 +1,4 @@
-#summary jSmart - JavaScript template engine
+#jSmart - JavaScript template engine
 
  * [GettingStarted Getting Started]
  * [syntax Syntax]
