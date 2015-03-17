@@ -1,0 +1,1 @@
+see http://www.smarty.net/docs/en/language.modifiers.tpl#language.modifier.capitalize for details
