@@ -1,8 +1,8 @@
 #jSmart - JavaScript template engine
 
- * [GettingStarted Getting Started]
- * [syntax Syntax]
- * [modifiers Variable modifiers]
+ * [Getting Started](GettingStarted)
+ * [Syntax](syntax)
+ * [Variable modifiers](modifiers)
   * [capitalize capitalize]
   * [cat cat]
   * [count count]
