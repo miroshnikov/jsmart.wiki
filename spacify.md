@@ -1,0 +1,1 @@
+see http://www.smarty.net/docs/en/language.modifier.spacify.tpl for details
