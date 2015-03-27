@@ -78,7 +78,6 @@
   * [{math}](math)
   * [{textformat}](textformat)
  * API
-   * [jSmart constructor](ctor)
    * [fetch](fetch) - returns the template output
    * [prototype.registerPlugin](registerPlugin) - dynamically register plugins
    * [escape_html](escape_html)
