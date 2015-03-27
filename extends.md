@@ -5,6 +5,7 @@
  * If a child template extends a parent template with the {extends} tag it may contain only [{block}](block) tags. Any other template content is **ignored**.
 
 | Attribute Name| Required| Default| Description* |
+|---|---|---|---|
 |file|Yes|n/a|The name of the template file which is extended|
 
 
