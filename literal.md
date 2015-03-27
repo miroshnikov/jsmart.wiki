@@ -1,0 +1,1 @@
+The content in `{literal}{/literal}` tags does not get interpreted and displayed as-is.
