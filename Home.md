@@ -60,18 +60,6 @@
   * [{nocache}](nocache)
   * [{php}](php)
   * [{section} {sectionelse}](section)
-    * .index
-    * .index_prev
-    * .index_next
-    * .iteration
-    * .first
-    * .last
-    * .rownum
-    * .loop
-    * .show
-    * .total 
-    * [{break}](break)
-    * [{continue}](continue)
   * [{strip}](strip)
   * [{while}](while)
  * Plugins
