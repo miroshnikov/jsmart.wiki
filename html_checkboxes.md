@@ -1,0 +1,1 @@
+see [{html_checkboxes} in PHP Smarty documentation] (http://www.smarty.net/docs/en/language.function.html.checkboxes.tpl)
