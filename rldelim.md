@@ -1,0 +1,1 @@
+{ldelim} and {rdelim} are used for escaping template delimiters, by default `{` and `}`. You can also use `{literal}{/literal}` to escape blocks of text eg Javascript or CSS.
