@@ -8,7 +8,7 @@
 
 This method registers functions or methods defined in your script as plugin. It uses the following parameters:
 
- * *type* defines the type of the plugin. Valid values are "*function*", "*block*" or "*modifier*"
+ * *type* defines the type of the plugin. Valid values are `function`, `block` or `modifier`
  * *name* defines the name of the plugin. 
  * *callback* defines the JavaScript callback function
 
