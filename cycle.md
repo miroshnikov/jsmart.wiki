@@ -1,0 +1,1 @@
+see [{cycle} in PHP Smarty documentation](http://www.smarty.net/docs/en/language.function.cycle.tpl)
